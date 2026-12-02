@@ -1,3 +1,4 @@
+// disable window decorations (top bar)
 prefer-no-csd
 
 // struts trim gaps at top/bottom to 4px
@@ -42,6 +43,7 @@ window-rule {
     default-floating-position x=10 y=10 relative-to="bottom-right"
 }
 
+// calculator opens floating
 window-rule {
     match app-id=r#"^(org\.gnome\.Calculator|gnome-calculator)$"#
     open-floating true
@@ -65,6 +67,7 @@ hotkey-overlay {
 // noctalia handles screenshots
 screenshot-path null
 
+// make electron prefer wayland
 environment {
     ELECTRON_OZONE_PLATFORM_HINT "auto"
 }

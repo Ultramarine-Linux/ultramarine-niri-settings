@@ -10,4 +10,3 @@ Default configuration for Ultramarine Niri (niri + Noctalia), packaged as `ultra
 ## TODO
 
 - make script that bookmarks xdg dirs in nautilus sidebar better than `xdg-user-dirs-gtk-update` (currently doesnt bookmark all of them, and the ones it does are in a weird order)
-- integrate wallpapers package and switch to the xdg default wallpaper stuff
