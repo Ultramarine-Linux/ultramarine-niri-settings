@@ -620,7 +620,7 @@ cursor {
 }
 
 switch-events {
-    lid-close { spawn "systemctl" "suspend-then-hibernate" }
+    lid-close { spawn "systemctl" "suspend-then-hibernate"; }
 }
 
 // ultramarine settings and noctalia binds
