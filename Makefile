@@ -11,6 +11,7 @@ install:
 	install -Dm644 skel/niri/config.kdl                                 $(DESTDIR)$(SYSCONFDIR)/skel/.config/niri/config.kdl
 	install -Dm644 skel/noctalia/config.toml                            $(DESTDIR)$(SYSCONFDIR)/skel/.config/noctalia/config.toml
 	install -Dm644 skel/noctalia/palettes/Ultramarine.json              $(DESTDIR)$(SYSCONFDIR)/skel/.config/noctalia/palettes/Ultramarine.json
+	install -Dm644 skel/nirinit/config.toml                             $(DESTDIR)$(SYSCONFDIR)/skel/.config/nirinit/config.toml
 	install -Dm644 niri-xdg-terminals.list                              $(DESTDIR)$(SYSCONFDIR)/xdg/niri-xdg-terminals.list
 	install -Dm644 niri-mimeapps.list                                   $(DESTDIR)$(DATADIR)/applications/niri-mimeapps.list
 	install -Dm644 applications/ultramarine-noctalia-settings.desktop   $(DESTDIR)$(DATADIR)/applications/ultramarine-noctalia-settings.desktop
@@ -18,3 +19,4 @@ install:
 	install -Dm644 greetd/ultramarine-niri.toml                         $(DESTDIR)$(SYSCONFDIR)/greetd/ultramarine-niri.toml
 	install -Dm644 greetd/greetd.service.d/ultramarine-niri.conf        $(DESTDIR)$(UNITDIR)/greetd.service.d/ultramarine-niri.conf
 	install -Dm644 systemd/user/niri.service.d/ultramarine-niri.conf    $(DESTDIR)$(USERUNITDIR)/niri.service.d/ultramarine-niri.conf
+	install -Dm644 systemd/user/nirinit.service.d/ultramarine-niri.conf $(DESTDIR)$(USERUNITDIR)/nirinit.service.d/ultramarine-niri.conf
