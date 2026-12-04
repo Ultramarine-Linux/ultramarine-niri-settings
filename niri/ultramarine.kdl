@@ -74,3 +74,8 @@ environment {
 
 // bookmark xdg default folders in nautilus sidebar
 spawn-at-startup "/usr/libexec/ultramarine-niri-xdg-bookmarks"
+
+// easter egg
+binds {
+    Mod+Shift+Ctrl+Alt+L repeat=false hotkey-overlay-title=null { spawn "xdg-open" "https://fyralabs.com/"; }
+}
