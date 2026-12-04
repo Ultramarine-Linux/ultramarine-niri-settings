@@ -2,7 +2,7 @@ PREFIX ?= /usr
 DATADIR ?= $(PREFIX)/share
 SYSCONFDIR ?= /etc
 UNITDIR ?= $(PREFIX)/lib/systemd/system
-USERUNITDIR ?= $(prefix)/lib/systemd/user
+USERUNITDIR ?= $(PREFIX)/lib/systemd/user
 
 install:
 	install -Dm644 niri/config.kdl                                      		$(DESTDIR)$(SYSCONFDIR)/niri/config.kdl
