@@ -2,7 +2,7 @@ binds {
     // #"Applications"
     Mod+T                       repeat=false hotkey-overlay-title="Open a Terminal: Alacritty" { spawn "alacritty"; }
     Mod+B                       repeat=false hotkey-overlay-title="Open the Browser: Firefox" { spawn "firefox"; }
-    Mod+E                       repeat=false hotkey-overlay-title="Open Files: Nautilus" { spawn "nautilus" "--new-window"; }
+    Mod+E                       repeat=false hotkey-overlay-title="Open Files: Luciole" { spawn "luciole"; }
 
     // #"Noctalia"
     Mod+Space                   repeat=false hotkey-overlay-title="Run an Application" { spawn "noctalia" "msg" "panel-toggle" "launcher"; }

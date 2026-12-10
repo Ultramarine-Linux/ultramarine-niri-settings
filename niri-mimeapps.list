@@ -1,5 +1,5 @@
 [Default Applications]
-inode/directory=org.gnome.Nautilus.desktop
+inode/directory=dev.noctalia.luciole.desktop
 
 # text
 text/plain=org.gnome.TextEditor.desktop
@@ -63,5 +63,5 @@ audio/x-opus+ogg=org.mozilla.firefox.desktop
 audio/vnd.wave=org.mozilla.firefox.desktop
 
 # network locations
-x-scheme-handler/smb=org.gnome.Nautilus.desktop
-x-scheme-handler/sftp=org.gnome.Nautilus.desktop
+x-scheme-handler/smb=dev.noctalia.luciole.desktop
+x-scheme-handler/sftp=dev.noctalia.luciole.desktop
