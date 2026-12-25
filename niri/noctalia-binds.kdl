@@ -1,6 +1,7 @@
 binds {
     // #"Applications"
     Mod+T                       repeat=false hotkey-overlay-title="Open a Terminal: Alacritty" { spawn "alacritty"; }
+    Mod+Return                  repeat=false hotkey-overlay-title="Open a Terminal: Alacritty" { spawn "alacritty"; }
     Mod+B                       repeat=false hotkey-overlay-title="Open the Browser: Firefox" { spawn "firefox"; }
     Mod+E                       repeat=false hotkey-overlay-title="Open Files: Nautilus" { spawn "nautilus" "--new-window"; }
 
@@ -10,6 +11,8 @@ binds {
     // Not available until niri 26.04, currently breaks the config
     // Mod                         {release repeat=false hotkey-overlay-title="Run an Application" { spawn "noctalia" "msg" "panel-toggle" "launcher"; }}
     Mod+Semicolon               repeat=false hotkey-overlay-title="Control Center" { spawn "noctalia" "msg" "panel-toggle" "control-center"; }
+    Mod+Ctrl+V                  repeat=false hotkey-overlay-title="Clipboard History" { spawn "noctalia" "msg" "panel-toggle" "clipboard"; }
+    Mod+Ctrl+Period             repeat=false hotkey-overlay-title="Emoji Picker" { spawn "noctalia" "msg" "panel-toggle" "launcher" "/emo"; }
     Mod+Shift+Comma             repeat=false hotkey-overlay-title="Noctalia Settings" { spawn "noctalia" "msg" "settings-toggle"; }
     Alt+Tab                     hotkey-overlay-title="Switch Windows" { spawn "noctalia" "msg" "window-switcher" "hold"; }
     Mod+Slash                   repeat=false hotkey-overlay-title="Show Important Hotkeys" { show-hotkey-overlay; }
@@ -29,6 +32,9 @@ binds {
     Mod+Ctrl+Minus              allow-when-locked=true hotkey-overlay-title="Volume Down" { spawn "noctalia" "msg" "volume-down"; }
     Mod+Ctrl+M                  repeat=false allow-when-locked=true hotkey-overlay-title="Mute Audio" { spawn "noctalia" "msg" "volume-mute"; }
     Mod+Alt+M                   repeat=false allow-when-locked=true hotkey-overlay-title="Mute Microphone" { spawn "noctalia" "msg" "mic-mute"; }
+    Mod+Alt+WheelScrollUp       allow-when-locked=true hotkey-overlay-title="Volume Up" { spawn "noctalia" "msg" "volume-up"; }
+    Mod+Alt+WheelScrollDown     allow-when-locked=true hotkey-overlay-title="Volume Down" { spawn "noctalia" "msg" "volume-down"; }
+    Mod+Alt+MouseMiddle         repeat=false allow-when-locked=true hotkey-overlay-title="Mute Audio" { spawn "noctalia" "msg" "volume-mute"; }
 
     // #"Media"
     XF86AudioPlay               allow-when-locked=true hotkey-overlay-title="Play or Pause" { spawn "noctalia" "msg" "media" "toggle"; }
