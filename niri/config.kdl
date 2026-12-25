@@ -485,6 +485,18 @@ binds {
     Mod+Ctrl+Shift+WheelScrollDown { move-column-right; }
     Mod+Ctrl+Shift+WheelScrollUp   { move-column-left; }
 
+    // Mouse side buttons are equivalent alternative to left/right arrow keys:
+    Mod+MouseForward            { focus-column-right; }
+    Mod+MouseBack               { focus-column-left; }
+    Mod+Ctrl+MouseForward       { move-column-right; }
+    Mod+Ctrl+MouseBack          { move-column-left; }
+    Mod+Shift+MouseForward      { focus-monitor-right; }
+    Mod+Shift+MouseBack         { focus-monitor-left; }
+    Mod+Shift+Ctrl+MouseForward { move-column-to-monitor-right; }
+    Mod+Shift+Ctrl+MouseBack    { move-column-to-monitor-left; }
+
+    Mod+MouseMiddle repeat=false { toggle-overview; }
+
     // Similarly, you can bind touchpad scroll "ticks".
     // Touchpad scrolling is continuous, so for these binds it is split into
     // discrete intervals.
