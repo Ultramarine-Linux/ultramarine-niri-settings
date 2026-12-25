@@ -43,6 +43,24 @@ window-rule {
     default-floating-position x=10 y=10 relative-to="bottom-right"
 }
 
+// steam friends opens as a thin column
+window-rule {
+    match app-id="steam" title="^Friends List$"
+    default-column-width { fixed 360; }
+}
+
+// librepods opens floating
+window-rule {
+    match app-id=r#"^me\.kavishdevar\.librepods$"#
+    open-floating true
+}
+
+// solaar opens floating
+window-rule {
+    match app-id="^solaar$"
+    open-floating true
+}
+
 // calculator opens floating
 window-rule {
     match app-id=r#"^(org\.gnome\.Calculator|gnome-calculator)$"#
@@ -60,6 +78,7 @@ debug {
     honor-xdg-activation-with-invalid-serial
 }
 
+// skip hotkey help menu at startup
 hotkey-overlay {
     skip-at-startup
 }
@@ -71,6 +90,7 @@ screenshot-path null
 environment {
     ELECTRON_OZONE_PLATFORM_HINT "auto"
 }
+
 // easter egg
 binds {
     Mod+Shift+Ctrl+Alt+L repeat=false hotkey-overlay-title=null { spawn "xdg-open" "https://fyralabs.com/"; }
