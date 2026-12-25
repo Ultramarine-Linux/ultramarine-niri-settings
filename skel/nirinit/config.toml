@@ -1,3 +1,0 @@
-[skip]
-# steam is notably broken and gets launched multiple times upon restore
-apps = ["steam"]
