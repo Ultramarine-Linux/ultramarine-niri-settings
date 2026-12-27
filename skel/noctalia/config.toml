@@ -32,6 +32,9 @@ widget_spacing = 5
 [bluetooth]
 connection_notifications = true
 
+[brightness]
+enable_ddcutil = true
+
 [calendar]
 
 [control_center]
